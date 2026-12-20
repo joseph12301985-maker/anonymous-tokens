@@ -1,18 +1,3 @@
-# Anonymous Tokens (AT)
-
-The implementations follow the two IETF standards drafts:
-
-*   [RSA Blind Signatures](https://datatracker.ietf.org/doc/draft-irtf-cfrg-rsa-blind-signatures/)
-*   [RSA Blind Signatures with Public Metadata](https://datatracker.ietf.org/doc/draft-amjad-cfrg-partially-blind-rsa/)
-
-As the standardization process is in progress, we expect the code in this repo
-to change over time to conform to modifications in the IETF specifications.
-
-## Problem Statement
-
-Anonymous Tokens (AT) are a cryptographic protocol that enables propagating
-trust in a cryptographically secure manner while maintaining anonymity. At a
-high level, trust propagation occurs in a two step manner.
 
 *   Trusted Setting (User and Signer): In the first stage, a specific user is in
     a trusted setting with a party that we denote the signer (also known as the
@@ -60,34 +45,8 @@ The Private Set Membership library requires the following dependencies:
 In order to run this library, you need to install Bazel, if you don't have it
 already. [Follow the instructions for your platform on the Bazel website. Make
 sure you are installing version
-8.0.1.](https://docs.bazel.build/versions/master/install.html).
+8.0.1.](https://docs.bazel.build/
 
 Note that you should have JDK 21 installed. It is needed to compile all Java
 builds as currently a dependency requires this version. This build option has
-been added to the .bazelrc file and is needed for the build to succeed.
-
-You also need to install Git, if you don't have it already.
-[Follow the instructions for your platform on the Git website.](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git)
-
-Once you've installed Bazel and Git, open a Terminal and clone the repository
-into a local folder.
-
-Navigate into the `anonymous-tokens` folder you just created, and build the
-library and dependencies using Bazel. Note, the library must be built using
-C++17.
-
-```bash
-cd anonymous-tokens
-bazel build ... --cxxopt='-std=c++17'
-```
-
-You may also run all tests (recursively) using the following command:
-
-```bash
-bazel test ... --cxxopt='-std=c++17'
-```
-
-## Disclaimers
-
-This is not an officially supported Google product. The software is provided
-as-is without any guarantees or warranties, express or implied.
+been added to the 
